@@ -1,0 +1,24 @@
+{
+  "usuarios": [
+    {
+      "name": "Peter Quill",
+      "email": "peter.quill@alura.com.br",
+      "password": "Senha12345"
+    },
+    {
+      "name": "Gamora",
+      "email": "gamora@alura.com.",
+      "password": "SenhaSegura!2025"
+    },
+    {
+      "name": "Rocket Raccoon",
+      "email": "rocket@alura.com.br",
+      "password": "SenhaFoguete#99"
+    },
+    {
+      "name": "Groot",
+      "email": "groot@alura.com.br",
+      "password": "EuSouGroot123"
+    }
+  ]
+}
