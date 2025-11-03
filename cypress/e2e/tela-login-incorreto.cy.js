@@ -1,3 +1,5 @@
+import { faker } from "@faker-js/faker";
+
 describe('Página de Login', () => {
     beforeEach(() => {
         cy.visit('https://sweetshop.netlify.app/');
@@ -5,7 +7,7 @@ describe('Página de Login', () => {
     })
 
   it('Deve preencher apenas o e-mail', () =>{
-    cy.get('#exampleInputEmail').type('leo@teste.com');
+    cy.get('#exampleInputEmail').type(faker.internet.email());
     cy.get('button.btn.btn-primary').click();
     cy.contains('Please enter a valid password.').should('be.visible');
   });
